@@ -2,16 +2,8 @@
  "_note": "Daily uptime per system, newest last, written by uptime/uptime-check.mjs (it keeps up to 180 days and trims the rest). The demo rows below are generated placeholder data so the bars render before your first real run — dead demo system is intentionally 0. Run the check once with --demo-clear to wipe to empty.",
  "version": 1,
  "window_days": 180,
- "generated_at": "2026-12-29T23:46:06.462Z",
+ "generated_at": "2026-12-30T00:03:28.565Z",
  "days": [
-  {
-   "date": "2026-06-22",
-   "systems": {
-    "web": 100,
-    "api": 100,
-    "demo-dead": 0
-   }
-  },
   {
    "date": "2026-06-23",
    "systems": {
@@ -1443,21 +1435,29 @@
     "api": 98.91,
     "demo-dead": 0
    }
+  },
+  {
+   "date": "2026-12-30",
+   "systems": {
+    "web": 100,
+    "api": 100,
+    "demo-dead": 0
+   }
   }
  ],
  "_counts": {
-  "2026-12-29": {
+  "2026-12-30": {
    "web": [
-    92,
-    92
+    1,
+    1
    ],
    "api": [
-    91,
-    92
+    1,
+    1
    ],
    "demo-dead": [
     0,
-    92
+    1
    ]
   }
  }
